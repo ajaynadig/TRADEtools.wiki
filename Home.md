@@ -6,4 +6,4 @@ Welcome to the TRADE wiki!
 
 3. [Running TRADE (bivariate)](https://github.com/ajaynadig/TRADE/wiki/3.-Running-TRADE-(bivariate))
 
-4. Estimating significance and standard errors of TRADE output
+4. (Estimating significance and standard errors of TRADE output)[https://github.com/ajaynadig/TRADE/wiki/4.-Estimating-significance-and-standard-errors-of-TRADE-output]
