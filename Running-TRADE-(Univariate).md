@@ -8,6 +8,7 @@ Sample command:
 TRADE_output <- TRADE(mode = "univariate",
                      results1 = results,
                      annot_table = NULL,
+                     genes_exclude = NULL,
                      n_sample = NULL)
 ```
 
@@ -16,6 +17,10 @@ TRADE_output <- TRADE(mode = "univariate",
 ### Annotations
 
 TRADE can estimate enrichments of differential expression effects in gene sets. To perform such an analysis, a number_genes x number_annotations matrix should be provided in the `annot_table` argument, with binary entries where 1 indicates membership in a gene set, and rownames contain gene names. The gene naming convention for the annotation must be the same as the input differential expression summary statistics.
+
+### Gene exclusion
+
+This input can be used to exclude genes present in the summary statistics from TRADE analysis. For example, if your dataset is from perturbation of a particular gene, and you are interested only in effects of perturbation on other genes, you may exclude that gene.
 
 ### Sampling from the inferred effect size distribution
 
