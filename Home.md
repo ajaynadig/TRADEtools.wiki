@@ -1,3 +1,5 @@
+**This wiki is in the process of being deprecated en route to submitting this package to Bioconductor. Please see the vignette .Rmd in vignettes/ for the most updated usage information.**
+
 Welcome to the TRADE wiki!
 
 1. [Preparing differential expression summary statistics for TRADE](https://github.com/ajaynadig/TRADE/wiki/1.-Preparing-Differential-Expression-Summary-Statistics-for-TRADE)
